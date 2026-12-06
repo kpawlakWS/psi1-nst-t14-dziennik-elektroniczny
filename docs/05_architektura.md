@@ -8,13 +8,23 @@
 
 ```mermaid
 C4Context
-    title Diagram kontekstu – System rezerwacji
-    Person(klient, "Klient", "Rezerwuje zasoby")
+    title Diagram kontekstu – System dziennika elektronicznego
+    Person(nauczyciel, "Nauczyciel", "Wpisuje oceny, frekwencję")
+    Person(klient, "Dyrektor Szkoły", "Zarządza szkołą")
+    Person(uczen, "Uczeń", "Pobiera naukę w szkole")
+    Person(rodzic, "Rodzic/Opiekun", "Opiekuje się uczniem")
+    Person(wychowawca, "Wychowawca", "Opiekuje się klasą w szkole")
     Person(admin, "Administrator", "Zarządza zasobami")
-    System(sys, "System rezerwacji", "Umożliwia rezerwację zasobów")
+    Person(pracownik, "Pracownik szkoły", "Zarządza danymi uczniów")
+    System(sys, "Dziennik elektroniczny", "Przechowuje informacje o ocenach, frekwencji")
     System_Ext(mail, "Serwer e-mail", "Wysyła powiadomienia")
+    Rel(nauczyciel, sys, "Używa", "HTTPS")
+    Rel(rodzic, sys, "Używa", "HTTPS")
+    Rel(wychowawca, sys, "Używa", "HTTPS")
+    Rel(uczen, sys, "Używa", "HTTPS")
     Rel(klient, sys, "Używa", "HTTPS")
-    Rel(admin, sys, "Konfiguruje", "HTTPS")
+    Rel(pracownik, sys, "Używa", "HTTPS")
+    Rel(admin, sys, "Zarządza", "HTTPS")
     Rel(sys, mail, "Wysyła e-maile", "SMTP")
 ```
 
