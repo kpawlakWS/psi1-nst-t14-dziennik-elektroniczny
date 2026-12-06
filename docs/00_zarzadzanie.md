@@ -12,7 +12,7 @@
 | Kamień | Termin oddania (tag) | Odpowiedzialny | Uwagi |
 |---|---|---|---|
 | M1 | 08.11.2026|Kacper Pawlak |brak |
-| M2 | | | |
+| M2 | 06.12.2026|Kacper Pawlak|brak |
 | M3 | | | |
 | M4 | | | |
 | v1.0 | | | |
